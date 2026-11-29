@@ -25,7 +25,7 @@ export function pillOf(it) {
   // 팀을 떠났어도 새 팀을 찾는 중이면("팀 이탈 · 제한적 FA", "탐색 허가(팀 이탈)") 구직 중으로 본다.
   if (/구직|탐색|\b(FA|LFT)\b/i.test(s)) return ["open", t("status.open")];
   if (/방출/.test(s)) return ["left", t("pill.released")];
-  if (/이탈|결별/.test(s)) return ["left", t("status.left")];
+  if (/이탈|결별|계약 종료(?! 예정)/.test(s)) return ["left", t("status.left")];
   // "BLG 합류 임박(보도)" 은 팀 이름을 읽어 보여 준다. 분류는 확인 필요 그대로 둬 "새 팀 합류" 개수가 바뀌지 않게 한다.
   var j = /^(.+?) 합류 임박/.exec(s);
   if (j) return ["unknown", t("pill.joinedReported", { team: j[1] })];

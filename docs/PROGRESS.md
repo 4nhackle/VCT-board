@@ -1037,3 +1037,8 @@ Liquipedia | 8 | 6 | 14
 
 - c2643d5 에서 팀 272곳에 `"tier": ""` 가 들어가 validate 오류 → 단위 시험 실패 → 배포 중단. validate 가 빈 등급을 없는 것으로 본다.
 - 확인: 시험 183 통과, validate·build 통과. 기록: `docs/sessions/2026-11-16-validate-empty-tier.md`. 브랜치 `fix/teams-empty-tier`, main 병합은 16:05 이후.
+
+## 점검 수정 (2026-11-29)
+
+- 낡은 번역은 배포를 막지 않고 경고만 낸다. "계약 종료"를 팀 떠남으로 읽는다. `package.json`("type": "module") 추가.
+- 확인: 시험 184 통과, validate 오류 0, css-check·build 통과. 기록: `docs/sessions/2026-11-29-audit-fixes.md`.
