@@ -278,6 +278,18 @@ t("이적 빈 도착 팀: validate 오류, 잔류의 빈 도착은 통과, pillO
   assert.equal(pillOf({ moved: true, status: "이적", next: "", team: "X", conf: "C", date: T }).slice(1, 2)[0], "새 팀 합류");
 });
 
+t("validate: 쓰이지 않는 낡은 번역은 경고만 내고 종료 0. 상태 '계약 종료' 는 팀 떠남, '계약 종료 예정' 은 확인 필요", () => {
+  const dir = tmp("stale");
+  for (const f of fixFiles()) fs.copyFileSync(path.join(FIX, f), path.join(dir, f));
+  fs.writeFileSync(path.join(dir, "i18n-en.json"), JSON.stringify({ "아무 데도 없는 글": "Unused" }));
+  const r = spawnSync(process.execPath, [VALIDATE, dir], { encoding: "utf8" });
+  assert.equal(r.status, 0, r.stderr);
+  assert.match(r.stderr, /낡은 번역: 1건/);
+  fs.rmSync(dir, { recursive: true, force: true });
+  assert.equal(pillOf({ status: "계약 종료", conf: "C", date: T })[0], "left");
+  assert.equal(pillOf({ status: "계약 종료 예정", conf: "C", date: T })[0], "unknown");
+});
+
 t("validate: 비고의 없는 날짜(2/30)는 '없는 날짜' 경고", () => {
   const dir = tmp("baddate");
   for (const f of fixFiles()) fs.copyFileSync(path.join(FIX, f), path.join(dir, f));
