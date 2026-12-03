@@ -8,7 +8,7 @@
   {"id": "furia", "name": "FURIA", "short": "", "region": "Americas", "country": "", "tier": "other", "active": false, "note": "2026-10-30 발로란트 철수 공식 발표 2026 1부 (2027 파트너 발표, Liquipedia VCT/2027/Partnered_Teams)", "aliases": []},
   {"id": "g2-esports", "name": "G2 Esports", "short": "G2", "region": "Americas", "country": "", "tier": "partner", "active": true, "note": "", "aliases": []},
   {"id": "kru-esports", "name": "KRÜ Esports", "short": "KRÜ", "region": "Americas", "country": "", "tier": "partner", "active": true, "note": "", "aliases": []},
-  {"id": "leviatan", "name": "Leviatán", "short": "LEV", "region": "Americas", "country": "", "tier": "partner", "active": true, "note": "", "aliases": ["LEVIATÁN"]},
+  {"id": "leviatan", "name": "Leviatán", "short": "LEV", "region": "Americas", "country": "", "tier": "partner", "active": true, "note": "12/1 2027 로스터 공식 발표(Leviatán 공식 X 12/1 00:00 UTC): spike·blowz·Neon·erde·lukxo, Onur 헤드 코치·Jhein 어시스턴트 코치", "aliases": ["LEVIATÁN"]},
   {"id": "leviatan-academy", "name": "Leviatán Academy", "short": "", "region": "Americas", "country": "", "tier": "academy", "active": true, "note": "", "aliases": []},
   {"id": "loud", "name": "LOUD", "short": "LOUD", "region": "Americas", "country": "Brazil", "tier": "partner", "active": true, "note": "", "aliases": []},
   {"id": "lyon", "name": "LYON", "short": "", "region": "Americas", "country": "", "tier": "", "active": false, "note": "발로란트 철수 발표(VCT Roster Tracker)", "aliases": []},
@@ -72,7 +72,7 @@
   {"id": "bleed-esports", "name": "Bleed Esports", "short": "", "region": "Pacific", "country": "", "tier": "", "active": true, "note": "", "aliases": []},
   {"id": "boom-esports", "name": "BOOM Esports", "short": "BME", "region": "Pacific", "country": "Indonesia", "tier": "challengers", "active": true, "note": "2026 1부 (2027 파트너 발표, Liquipedia VCT/2027/Partnered_Teams) / 11/20 BOOM Esports와 합병 공식 발표(Team Secret 공식 X 11/20 13:00 UTC), 합병 팀 'Team Secret x BOOM'(team-secret-x-boom)", "aliases": ["Team Secret x BOOM"]},
   {"id": "crazy-raccoon", "name": "Crazy Raccoon", "short": "CR", "region": "Pacific", "country": "Japan", "tier": "partner", "active": true, "note": "(2027 파트너 발표, Liquipedia VCT/2027/Partnered_Teams)", "aliases": []},
-  {"id": "detonation-focusme", "name": "DetonatioN FocusMe", "short": "DFM", "region": "Pacific", "country": "", "tier": "challengers", "active": true, "note": "2027 VCT 파트너 탈락. 11/2 선수 4·코치 3 계약 종료 공식 공지, 도전자로 신규 로스터 모집 중 2026 1부 (2027 파트너 발표, Liquipedia VCT/2027/Partnered_Teams)", "aliases": []},
+  {"id": "detonation-focusme", "name": "DetonatioN FocusMe", "short": "DFM", "region": "Pacific", "country": "", "tier": "challengers", "active": true, "note": "2027 VCT 파트너 탈락. 11/2 선수 4·코치 3 계약 종료 공식 공지, 도전자로 신규 로스터 모집 중 2026 1부 (2027 파트너 발표, Liquipedia VCT/2027/Partnered_Teams) / 11/30 2027 로스터 공식 발표(VCT Pacific 공식 Threads·Sheep Esports [OFFICIAL] 11/30 12:10 UTC): gyen·Minty·popogachi·Suggest·Lakia, ENZA 헤드 코치·Mocchan·Novady 코치", "aliases": []},
   {"id": "f4q", "name": "F4Q", "short": "", "region": "Pacific", "country": "South Korea", "tier": "", "active": true, "note": "", "aliases": []},
   {"id": "fennel", "name": "FENNEL", "short": "", "region": "Pacific", "country": "Japan", "tier": "", "active": true, "note": "", "aliases": []},
   {"id": "full-sense", "name": "FULL SENSE", "short": "FS", "region": "Pacific", "country": "", "tier": "partner", "active": true, "note": "", "aliases": []},
@@ -224,7 +224,7 @@
   {"id": "incognito", "name": "Incognito", "short": "", "region": "", "country": "", "tier": "", "active": true, "note": "", "aliases": []},
   {"id": "inside-games", "name": "Inside Games", "short": "", "region": "", "country": "", "tier": "", "active": true, "note": "", "aliases": []},
   {"id": "irregulars", "name": "IRREGULARS", "short": "", "region": "", "country": "", "tier": "", "active": true, "note": "", "aliases": []},
-  {"id": "jadeite", "name": "Jadeite", "short": "", "region": "", "country": "", "tier": "", "active": false, "note": "", "aliases": []},
+  {"id": "jadeite", "name": "Jadeite", "short": "", "region": "", "country": "", "tier": "", "active": true, "note": "", "aliases": []},
   {"id": "keyd-stars", "name": "Keyd Stars", "short": "", "region": "", "country": "", "tier": "", "active": true, "note": "", "aliases": []},
   {"id": "kizuna-esports", "name": "Kizuna Esports", "short": "", "region": "", "country": "", "tier": "", "active": true, "note": "", "aliases": []},
   {"id": "kpi-gaming", "name": "KPI Gaming", "short": "", "region": "", "country": "", "tier": "", "active": true, "note": "", "aliases": []},
@@ -358,5 +358,7 @@
   {"id": "wildcard", "name": "Wildcard", "short": "", "region": "Americas", "country": "", "tier": "challengers", "active": true, "note": "2부 팀 — VCT 2027 Americas Kickoff NA Qualifier Playoffs 출전. 11/20 로스터 공식 발표(VLR 뉴스 11/20): icy·neT·nerve·Spaz·zerona. 1부 출신 합류(neT·Spaz·zerona·nerve) 반영용으로 추가 (1부 기준 외)", "aliases": ["Wildcard"]},
   {"id": "team-secret-x-boom", "name": "Team Secret x BOOM", "short": "TSB", "region": "Pacific", "country": "Indonesia", "tier": "challengers", "active": true, "note": "2026 1부 승계(모팀 Team Secret·BOOM Esports 모두 2026 1부). 2026-11-20 합병 공식 발표(Team Secret 공식 X 11/20 13:00 UTC), VLR 팀 페이지 'Team Secret x BOOM'(TSB) 등재. Sheep Pacific 허브 Kickoff 10팀에는 미포함(2027 파트너 아님)", "aliases": ["Team Secret x BOOM Esports"]},
   {"id": "g2-gozen", "name": "G2 Gozen", "short": "", "region": "EMEA", "country": "", "tier": "other", "active": true, "note": "G2 Esports 산하 Game Changers 팀(비1부). jtay 이전 소속(VLR 이적 로그 11/6)", "aliases": []},
-  {"id": "drx-academy", "name": "DRX Academy", "short": "", "region": "Pacific", "country": "South Korea", "tier": "academy", "active": true, "note": "11/28 신규 — KIWOOM DRX 승격(apeX·NGen·XoNs) 이전 소속 참조용(Sheep Esports 11/28)", "aliases": []}
+  {"id": "drx-academy", "name": "DRX Academy", "short": "", "region": "Pacific", "country": "South Korea", "tier": "academy", "active": true, "note": "11/28 신규 — KIWOOM DRX 승격(apeX·NGen·XoNs) 이전 소속 참조용(Sheep Esports 11/28)", "aliases": []},
+  {"id": "igzist", "name": "IGZIST", "short": "", "region": "Pacific", "country": "Japan", "tier": "challengers", "active": true, "note": "2부 팀 — popogachi 이전 소속 참조용(Liquipedia, 12/2 신규)", "aliases": ["IGZIST"]},
+  {"id": "detonation-focusme-academy", "name": "DetonatioN FocusMe Academy", "short": "DFM.A", "region": "Pacific", "country": "Japan", "tier": "academy", "active": true, "note": "12/2 신규 — Novady 이전 소속 참조용(Liquipedia)", "aliases": ["DFM Academy"]}
 ]
